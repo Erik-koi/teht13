@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Karkausvuosi</title>
+</head>
+<body>
+
+    <h1>Onko vuosi karkausvuosi?</h1>
+
+    Vuosi: <input type="number" id="v">
+    <button onclick="tarkista()">Tarkista</button>
+
+    <p id="t"></p>
+
+    <script>
+        function tarkista() {
+            let v = Number(document.getElementById("v").value);
+
+            if ((v % 4 === 0 && v % 100 !== 0) || v % 400 === 0) {
+                document.getElementById("t").innerHTML = v + " on karkausvuosi";
+            } else {
+                document.getElementById("t").innerHTML = v + " ei ole karkausvuosi";
+            }
+        }
+    </script>
+
+</body>
+</html>
